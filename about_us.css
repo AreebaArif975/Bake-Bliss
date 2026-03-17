@@ -1,0 +1,123 @@
+body, p, h1, a, input, button {
+  font-family: 'Lucida Handwriting', cursive;
+}
+
+body {
+  background-image: url('Homepage.png'), url('Hpageinvert.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  padding: 10px 0;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo img {
+  width: 150px;
+}
+
+h1 {
+  font-size: xx-large;
+  color: rgb(101, 71, 30);
+}
+
+a {
+  font-size: large;
+  text-decoration: none;
+  color: rgb(138, 117, 90);
+  margin: 0 20px;
+}
+
+.search-bar {
+  text-align: center;
+  font-size: 24px;
+  display: flex;
+  margin-left: 20px;
+}
+
+.search-bar input {
+  padding: 10px;
+  margin-right: 10px;
+}
+
+.search-bar button {
+  padding: 5px 10px;
+  background-color: pink;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  margin: 10px 0;
+  font-size: 10px;
+  background-color: pink;
+  padding: 15px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgb(101, 71, 30);
+}
+
+.recipe-results {
+  margin-top: 20px;
+}
+
+.recipe-card {
+  border: 2px solid palevioletred;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.A {
+  background-image: url('A.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  margin: 0;
+  padding-top: 0;
+}
+
+.para {
+  text-align: center;
+  padding-bottom: 1px;
+  padding-top: 350px;
+  padding-left: 12%;
+  color: brown;
+}
+
+.chef { 
+  background-image: url('Hpageinvert.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  background-attachment: scroll;
+  margin: 0;
+  padding: 0;
+}
+
+.transparent {
+
+  border: black;
+
+}
+
+
+.info {
+  text-align: left;
+  text-align: center;
+  color: brown;
+  font-size: 30px;
+  padding: 20px;
+}

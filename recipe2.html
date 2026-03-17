@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hot chocolate bombs</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lucida+Handwriting&display=swap">
+    <style>
+        body {
+            background: url('recipe_bg.jpg') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Lucida Handwriting', cursive;
+            margin: 0;
+            color: brown;
+        }
+
+        .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 20px;
+        }
+
+        h1 {
+            color: brown;
+            font-size: 6em; 
+            font-family: 'Lucida Handwriting', cursive;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        img {
+            width: 30%;
+            object-fit: cover;
+            margin-right: 20px;
+        }
+
+        .recipe {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .ingredients,
+        .description {
+            flex: 1;
+            text-align: left;
+            padding: 0 20px;
+        }
+
+        .ingredients ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .ingredients li {
+            width: calc(20% - 10px);
+        }
+
+        .description h2 {
+            margin-top: 0;
+        }
+
+        .description p {
+            margin-top: 0;
+        }
+
+        .description ol {
+            margin-top: 0;
+            margin-left: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="recipe2_img.png" alt="Hot chocolate bombs">
+        <div class="recipe">
+            <h1>Hot Chocolate Bombs</h1>
+            <div class="ingredients">
+                <h2>Ingredients:</h2>
+                <ul>
+                    <li>Chocolate</li>
+                    <li>Marshmallows</li>
+                    <li>Chocolate Milk Powder</li>
+                </ul>
+            </div>
+            <div class="description">
+                <h2>Recipe Description:</h2>
+                <p>
+                    <ol>
+                        <li>First, melt the chocolate in a bowl above a small pot of hot water.</li><br>
+                        <li>Brush the molds with a layer of chocolate.</li><br>
+                        <li>Let the chocolate set then remove it from the mold.</li><br>
+                        <li>Heat up a saucepan on a medium-low heat and carefully melt the edges of the chocolate bomb. Place it in a cupcake paper or in a round cookie cutter to hold it in place as you fill it.</li><br>
+                        <li>Fill one half of the bomb with the chocolate milk powder and mini marshmallows.</li><br>
+                        <li>Place another half of the bomb on top (remember to melt the edges on a pan first for it seals).</li><br>
+                        <li>Decorate the cocoa bombs in any way you like with more chocolate, icing, or sprinkles.</li><br>
+                        <li>Let them set and then store them until you are ready to use them.</li><br>
+                    </ol>
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

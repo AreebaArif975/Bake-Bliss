@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S'mores Bars</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lucida+Handwriting&display=swap">
+    <style>
+        body {
+            background: url('recipe_bg.jpg') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Lucida Handwriting', cursive;
+            margin: 0;
+            color: brown;
+        }
+
+        .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 20px;
+        }
+
+        h1 {
+            color: brown;
+            font-size: 6em;
+            font-family: 'Lucida Handwriting', cursive;
+            margin-bottom: 10px;
+            text-align: center; 
+        }
+
+        img {
+            width: 30%;
+            object-fit: cover;
+            margin-right: 20px;
+        }
+
+        .recipe {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .ingredients,
+        .description {
+            flex: 1;
+            text-align: left;
+            padding: 0 20px;
+        }
+
+        .ingredients ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .ingredients li {
+            width: calc(20% - 10px);
+        }
+
+        .description h2 {
+            margin-top: 0;
+        }
+
+        .description p {
+            margin-top: 0;
+        }
+
+        .description ol {
+            margin-top: 0;
+            margin-left: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="recipe1_img.png" alt="S'mores Bars">
+        <div class="recipe">
+            <h1>S'mores Bars</h1>
+            <div class="ingredients">
+                <h2>Ingredients:</h2>
+                <ul>
+                    <li>Egg</li>
+                    <li>Brown sugar</li>
+                    <li>Butter</li>
+                    <li>Salt</li>
+                    <li>Chocolate bars</li>
+                    <li>Vanilla</li>
+                    <li>Flour</li>
+                    <li>Graham cracker crumbs</li>
+                    <li>Marshmallow creme</li>
+                    <li>Baking powder</li>
+                </ul>
+            </div>
+            <div class="description">
+                <h2>Recipe Description:</h2>
+                <p>
+                    <ol>
+                        <li>Preheat the oven to 350°F. Grease and fully line an 8x8-inch baking pan with parchment paper. In a medium mixing bowl, whisk together the flour, graham cracker crumbs, salt, and baking powder.</li><br>
+                        <li>In a medium mixing bowl or the bowl of a stand mixer fitted with the paddle attachment, beat the butter and sugar at medium speed until light and fluffy, 2 to 3 minutes. Stop to scrape down the sides of the bowl as needed.</li><br>
+                        <li>Beat in the egg and vanilla until well combined.</li><br>
+                        <li>Add the flour mixture and beat on low speed until combined, stopping to scrape down the sides of the bowl once during mixing.</li><br>
+                        <li>Press half of the dough into the bottom of the pan in a single layer.</li><br>
+                        <li>Dollop the marshmallow crème on top. Using a greased spatula, spread the crème into as evenly of a layer as you can.</li><br>
+                        <li>Break up the chocolate bars into chunks and scatter over the crème layer.</li><br>
+                        <li>Scatter small pieces of the remaining dough over the chocolate and marshmallow. Bake for 20 to 25 minutes or the marshmallow crème has puffed and is lightly golden brown and the dough has turned golden. Let cool completely in the pan before cutting into bars.</li><br>
+                    </ol>
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

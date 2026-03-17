@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brownie</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lucida+Handwriting&display=swap">
+    <style>
+        body {
+            background: url('recipe_bg.jpg') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Lucida Handwriting', cursive;
+            margin: 0;
+            color: brown;
+        }
+
+        .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 20px;
+        }
+
+        h1 {
+            color: brown;
+            font-size: 6em; 
+            font-family: 'Lucida Handwriting', cursive;
+            margin-bottom: 10px;
+            text-align: center; 
+        }
+
+        img {
+            width: 30%;
+            object-fit: cover;
+            margin-right: 20px;
+        }
+
+        .recipe {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .ingredients,
+        .description {
+            flex: 1;
+            text-align: left;
+            padding: 0 20px;
+        }
+
+        .ingredients ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .ingredients li {
+            width: calc(20% - 10px);
+        }
+
+        .description h2 {
+            margin-top: 0;
+        }
+
+        .description p {
+            margin-top: 0;
+        }
+
+        .description ol {
+            margin-top: 0;
+            margin-left: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="recipe3_img.png" alt="Brownies">
+        <div class="recipe">
+            <h1>Brownies</h1>
+            <div class="ingredients">
+                <h2>Ingredients:</h2>
+                <ul>
+                    <li>Chocolate Chips</li>
+                    <li>Eggs</li>
+                    <li>Granulated Sugar</li>
+                    <li>Butter</li>
+                    <li>Salt</li>
+                    <li>Vanilla</li>
+                    <li>Flour</li>
+                    <li>Cocoa powder</li>
+                </ul>
+            </div>
+            <div class="description">
+                <h2>Recipe Description:</h2>
+                <p>
+                    <ol>
+                        <li> Pop the unsalted butter into a large microwave-safe bowl, and melt it in the microwave in 20-second intervals. Stir between each interval to help prevent the butter from splattering. The butter will be fully melted in about 2 minutes, depending on your microwave. Carefully remove the bowl from the microwave (use oven mitts if the bowl is hot) and add the granulated sugar and cocoa powder. Whisk vigorously for 30 seconds.</li><br>
+                        <li>Add in the eggs, vanilla, and salt and whisk to combine.</li><br>
+                        <li>Add the all-purpose flour to the mixture.</li><br>
+                        <li>Pour in the chocolate chips.</li><br>
+                        <li>Mix with a spatula until just combined.</li><br>
+                        <li>Lightly grease an 8x8-inch baking pan with baking spray and line it with parchment paper. Spread the brownie batter into the prepared pan. Bake for about 35 to 40 minutes at 350°F. Insert a toothpick into the center to check doneness. For fudgy brownies, the toothpick will come out with several moist crumbs, and for cakey brownies it should have just a few crumbs. Let the brownies cool completely in the pan before slicing so they firm up nicely.</li><br>
+                    </ol>
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

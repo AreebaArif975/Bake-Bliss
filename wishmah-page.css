@@ -1,0 +1,140 @@
+body {
+    background-color: #c2e0df;
+    background-size: cover;
+    background-repeat: repeat;
+    background-attachment: scroll;
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Handwriting', cursive;
+}
+
+header {
+    padding: 10px 20px; 
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    width: 150px;
+}
+
+h1 {
+    font-size: 3em;
+    color: rgb(101, 71, 30);
+    font-family: 'Lucida Handwriting', cursive;
+}
+
+a {
+    font-size: 1.5em;
+    text-decoration: none;
+    color: rgb(138, 117, 90);
+    margin: 0 20px;
+    font-family: 'Lucida Handwriting', cursive;
+}
+.search-bar {
+    text-align: center;
+    font-size: 24px;
+    display: flex;
+    margin-left: 20px;
+  }
+  
+  .search-bar input {
+    padding: 10px;
+    margin-right: 10px;
+  }
+  
+  .search-bar button {
+    padding: 5px 10px;
+    background-color: pink;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+  }
+  
+  
+  ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  li {
+    margin: 10px 0;
+    font-size: 10px;
+    background-color: pink;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgb(101, 71, 30);
+  }
+  
+  .recipe-results {
+    margin-top: 20px;
+  }
+  
+  .recipe-card {
+    border: 2px solid palevioletred;
+    padding: 10px;
+    margin-bottom: 10px;
+  }
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.img {
+    display: flex;
+    align-items: center;
+    margin: 10px;
+}
+
+.recipe-image {
+
+    max-width: 300px;
+    max-height: auto;
+    margin-right: 5%;
+}
+
+.text-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 55%;
+}
+
+.text-content h2 {
+    font-size: 3em;
+    color: #500;
+    margin-top: 7px;
+    text-align: left;
+    font-family: 'Lucida Handwriting', cursive;
+}
+
+.text-content p {
+    font-size: 1.75em;
+    margin-bottom: 30px;
+    color: #500;
+    text-align: left;
+    font-family: 'Lucida Handwriting', cursive;
+}
+
+.text-content a {
+    display: inline-block;
+    text-align: center;
+    font-size: 0.65em;
+    background-color: #cfb198;
+    border-radius: 10px;
+    border: 2px solid #500;
+    height: 30px;
+    width: 120px;
+    color: white;
+    text-decoration: none;
+    margin-top: 5px;
+    padding: 5px;
+    font-family: 'Lucida Handwriting', cursive;
+}
+
+.favorites {
+    padding: 20px;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lucida+Handwriting&display=swap">
+    <script>
+        function done()
+        {
+            alert("Login done successfully!");
+            return true;
+        }
+    </script>
+</head>
+<body background="login_bg.jpg" style="background-size: cover; background-position: center;">
+    <div style="text-align: center;">
+    <h1 style="color: brown; font-size: 5em; font-family: 'Lucida Handwriting', cursive; margin-bottom: 10px;">Login Form</h1>
+    <form>
+        <label for="name"><h2 style="color: brown; margin-bottom: 10px; margin-top: 10px; font-family: 'Lucida Handwriting', cursive; font-size: 2em;">Username</h2></label>
+        <input type="text" style="width: 300px; height: 30px; margin-bottom: 0px; margin-top: 10px;" id="name" required>
+        <label for="password"><h2 style="color: brown; margin-bottom: 10px;font-family: 'Lucida Handwriting', cursive; margin-top: 10px; font-size: 2em;">Password</h2></label>
+        <input type="password" style="width: 300px; height: 30px; margin-bottom: 10px;" id="password" required>
+        <br><br>
+        <input type="submit" value="SUBMIT" style="text-align: center; width: 7pc; height: 2.5pc; color: brown; background-color: #c2e0df; border-radius: 10px;" onclick="done(); redirect(event);">
+    </form>
+    <script>
+        function redirect(event) {
+        event.preventDefault();
+        var name = document.getElementById("name").value.toLowerCase();
+        if (name === "areeba") 
+        {
+            window.location.href = "areeba-page.html";
+        } 
+        else if (name === "wishmah") 
+        {
+            window.location.href = "wishmah-page.html";
+        }
+        else 
+        {
+            alert("Invalid name. Please enter 'Areeba' or 'Wishmah' as Username.");
+        }
+    }
+    </script>
+    <h3 style="color: brown; position: fixed; top: 90%; left: 40%; margin-right: 20px;  font-family: 'Lucida Handwriting', cursive; font-size: 1em;">Don't have an account yet?</h3><br>
+    <h3 style="color: brown; position: fixed; top: 93%; left: 40%; margin-right: 20px;  font-family: 'Lucida Handwriting', cursive; font-size: 1em;">Register Now!</h3>
+    <a href="registration.html"><button style="position: fixed; top: 95%; left: 49%; width: 70px; height: 30px; color: brown; background-color: #c2e0df; border-radius: 10px;">SIGN UP</button></a>
+    </div>
+</body>
+</html>

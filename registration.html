@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <script>
+        function done() {
+            alert("Registration done successfully!");
+            return true;
+        }
+    </script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lucida+Handwriting&display=swap">
+    <style>
+        body {
+            background: url('registration_bg.jpg') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            color: brown;
+        }
+
+        .container {
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        h1 {
+            color: brown;
+            font-size: 5em;
+            font-family: 'Lucida Handwriting', cursive;
+            margin-bottom: 10px;
+        }
+
+        form {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .form-section {
+            width: 45%;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        label {
+            margin-bottom: 10px;
+            font-size: 3em;
+            font-family: 'Lucida Handwriting', cursive;
+        }
+
+        label strong {
+            font-weight: bold;
+        }
+
+        input, select {
+            width: auto;
+            height: auto;
+            margin-bottom: 10px;
+            margin-top: 10px;
+            font-size: 1.5em;
+            border-radius: 5px;
+            border: 1px solid brown;
+            padding: 8px; /* Added padding for better appearance */
+        }
+
+        .submit-btn {
+            text-align: center;
+            width: 10pc;
+            height: 3pc;
+            background-color: white;
+            color: brown;
+            border-radius: 10px;
+            border: 2px solid brown;
+            font-size: 1.5em;
+            cursor: pointer;
+        }
+
+        h4 {
+            color: brown;
+            margin-bottom: 10px;
+            margin-top: 10px;
+            font-size: 1em;
+            font-family: 'Lucida Handwriting', cursive;
+        }
+
+        .login-btn {
+            position: fixed;
+            bottom: 15px;
+            right: 44.5%;
+            width: 10pc;
+            height: 3pc;
+            background-color: white;
+            color: brown;
+            border-radius: 10px;
+            border: 2px solid brown;
+            font-size: 1.5em;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Registration Form</h1>
+        <form method="post">
+            <div class="form-section">
+                <label for="first_name">First Name</label><br>
+                <input type="text" id="first_name" name="first_name" required><br>
+
+                <label for="last_name">Last Name</label><br>
+                <input type="text" id="last_name" name="last_name" required><br>
+
+                <label for="gender">Gender</label><br>
+                <select id="gender" name="gender" required>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                </select><br>
+            </div>
+
+            <div class="form-section">
+                <label for="email">Email</label><br>
+                <input type="email" id="email" name="email" required><br>
+
+                <label for="password">Password</label><br>
+                <input type="password" id="password" name="password" required><br>
+
+                <label for="confirm_password">Confirm Password</label><br>
+                <input type="password" id="confirm_password" name="confirm_password" required><br>
+            </div>
+
+            <button class="submit-btn" type="submit" onclick="done()">Register</button>
+        </form>
+        <h4>If you have signed up successfully, please click on the login button below</h4>
+    </div>
+    <a href="login.html"><button class="login-btn">LOGIN</button></a>
+</body>
+</html>
